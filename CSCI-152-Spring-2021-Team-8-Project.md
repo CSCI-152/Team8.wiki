@@ -16,7 +16,7 @@ Three different user types can access the software:
 
 ### **1.3 Overview**
 
-This document will go over the MyCar and its functions. In the second section, the document will go over the functionality of the application. It will tell of the design that the application will take and how it works. The third section, will further explains the functions of the application and list the non-functional requirements. 
+This document will go over PDMS and its functions. In the second section, the document will go over the functionality of the application. It will tell of the design that the application will take and how it works. The third section, will further explains the functions of the application and list the non-functional requirements. 
 
 ## 2 Description
 

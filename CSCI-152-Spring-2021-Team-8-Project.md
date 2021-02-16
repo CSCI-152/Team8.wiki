@@ -3,7 +3,7 @@
 ## 1. Introduction
 
 ### **1.1 Purpose**
-This is a mobile application that will help patients schedule their appointments with doctors online. This platform is for patients who are unable to see their doctor in person to schedule their appointments. 
+PDMS is a mobile application that will help patients schedule their appointments with doctors online. This platform is for patients who are unable to see their doctor in person to schedule their appointments. 
 
 ### **1.2 Scope**
 
@@ -29,16 +29,15 @@ This document will go over PDMS and its functions. In the second section, the do
 The client, doctor, and admin are the users that interact with the server. Interacting with the server will be how the user get most of the information and data. 
 
 ### **2.1.2 Client**
-
+The client interfaces with the server, which in turn hosts the database holding the data that the client interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The client also searches for dates using a local database, and features are able to be filtered and isolated to finalize a choice for their respective appointments with their doctors.
 
 
 ### **2.1.3 Doctor**
-
+The Doctor has its own type of login separate from the client, personal details of the business can be stored using encrypted methods. Patients' history from their patient charts to be looked into by the doctor  are stored in a local database.
 
 
 ### **2.1.4 App Admin**
-
-
+The administrator has its own type of login separate from the patient or the doctor types, and is strictly for maintaining the list of users (both client and dealership) with the capability of account deletion.
 
 ### **2.1.5 Server**
 
@@ -103,20 +102,20 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: Searches for doctor based on a number of filters customized by the user. 
 >> * Dependencies: C-Dashboard
 
-**Select Vehicle** --- _ID_: Reservation
+**Calendar and Reservation** --- _ID_: Reservation
 >>> * Function: Allows the user to reserve appointment based on their search criteria on the Search page. 
->>> * Dependencies: Search
+>>> * Dependencies: Search, Calendar
 
-**Shopping Cart** --- _ID_: Calendar
+**Calendar and Reservation** --- _ID_: Calendar
 >>>> * Function: Allows user to 
 >>>> * Dependencies: C-Dashboard, Calendar
 
-**Order Confirmation** --- _ID_: Confirm
+**Order Confirmation** --- _ID_: Settings 
 >>>>> * Function: Provides a confirmation of the reservation in the Shopping Cart. 
->>>>> * Dependencies: Cart
+>>>>> * Dependencies: Settings
 
 **Current Reservations** --- _ID_: Reservations
->> * Function: Displays the user's current orders with name of the vehicle, features, and how long the reservation will last. 
+>> * Function: Displays the user's current orders with name of the doctor, features, and how long the appointment will last. 
 >> * Dependencies: C-Dashboard
 
 **Calendar View** --- _ID_: Calendar
@@ -137,16 +136,16 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
 > * Dependencies: Login
 
-**View Inventory** --- _ID_: Inventory
->> * Function: A page that displays the entire inventory available to be reserved by the client. The user can add or delete vehicles here. 
+**View Patient Chart** --- _ID_: Patient Chart 
+>> * Function: A page that displays the entire patient history available to be reserved by the doctor. The doctor can add or delete patients and their history here. 
 >> * Dependencies: D-Dashboard
 
-**Add Vehicle** --- _ID_: Add
->>> * Function: A page that allows the user to add a vehicle and specify features to the local database. 
+**Add Medications** --- _ID_: Add
+>>> * Function: A page that allows the user to add medications and specify features to the local database. 
 >>> * Dependencies: Inventory
 
-**Delete Vehicle** --- _ID_: Delete
->>> * Function: A page that allows the user to delete a vehicle from the local database. 
+**Delete Medications** --- _ID_: Delete
+>>> * Function: A page that allows the user to delete medications from the local database. 
 >>> * Dependencies: Inventory
 
 **Update Account Info** --- _ID_: D-Update

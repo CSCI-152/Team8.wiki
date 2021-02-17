@@ -104,11 +104,11 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 **Calendar and Reservation** --- _ID_: Reservation
 >>> * Function: Allows the user to reserve appointment based on their search criteria on the Search page. 
->>> * Dependencies: Search, Calendar
+>>> * Dependencies: Search, Calendar and Reservations
 
 **Calendar and Reservation** --- _ID_: Calendar
 >>>> * Function: Allows user to 
->>>> * Dependencies: C-Dashboard, Calendar
+>>>> * Dependencies: C-Dashboard, Calendar and Reserverations
 
 **Order Confirmation** --- _ID_: Settings 
 >>>>> * Function: Provides a confirmation of the reservation in the Shopping Cart. 
@@ -120,7 +120,7 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 
 **Calendar View** --- _ID_: Calendar
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
->>> * Dependencies: Reservations
+>>> * Dependencies: Calendar and Reservations
 
 **Update Account Info** --- _ID_: C-Update
 >> * Function: Allows the user modify their account details (name, email, password, etc.) 
@@ -140,13 +140,13 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 >> * Function: A page that displays the entire patient history available to be reserved by the doctor. The doctor can add or delete patients and their history here. 
 >> * Dependencies: D-Dashboard
 
-**Add Medications** --- _ID_: Add
+**Add Medications** --- _ID_: Add Medications
 >>> * Function: A page that allows the user to add medications and specify features to the local database. 
->>> * Dependencies: Inventory
+>>> * Dependencies: Prescriptions
 
-**Delete Medications** --- _ID_: Delete
+**Delete Medications** --- _ID_: Delete Medications 
 >>> * Function: A page that allows the user to delete medications from the local database. 
->>> * Dependencies: Inventory
+>>> * Dependencies: Prescriptions
 
 **Update Account Info** --- _ID_: D-Update
 >> * Function: Allows the user modify their account details (name, email, password, etc.) 

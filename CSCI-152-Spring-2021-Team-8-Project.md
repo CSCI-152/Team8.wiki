@@ -194,21 +194,18 @@ MyCar utilizes a local database for reading and writing data for the vehicle inf
 If the user logins 3 times, the user will be locked out of the account automatically for the sake of protecting account from hackers. 
 
 ## 4 Prioritization 
-
+![](https://github.com/CSCI-152/Team8/blob/main/CSCI%20152%20Project%20Gnatt%20Chart%20-%20Gantt%20Chart%20w_%20%25%20Complete%20(1).pdf)
 
 
 ## 5 Diagrams
 
 ### **5.1 Use Case**
+![]()
 
 
-
-### **5.2 Class Diagram**
-
-
-### **5.3 Sequence Diagrams**
+### **5.2 Sequence Diagrams**
+![]()
 
 
-
-### **5.4 Wireframes**
-![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/MyCarApp%20Home%20Wireframe.png)
+### **5.3 Wireframes**
+![]()

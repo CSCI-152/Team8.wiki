@@ -22,7 +22,7 @@ This document will go over PDMS and its functions. In the second section, the do
 
 ### **2.1 Application Components**
 
-![](https://github.com/CSCI-150-LAB/Team8Repo/blob/master/150_project_components_01.jpg)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMSProjectComponents.png)
 
 ### **2.1.1 Client, Doctor, and Admin**
 

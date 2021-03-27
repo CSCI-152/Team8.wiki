@@ -236,4 +236,5 @@ If the user logins 3 times, the user will be locked out of the account automatic
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Doctor%20Patient%20Chart%20Wireframe.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Doctor%20Medications%20Wireframe.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Admin%20Account%20Search.png)
-![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Admin%20Modify%20Bill%20Wireframe.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Admin%20Fees%20Wireframe.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Admin%20Fees%20Update%20Dialog%20Wireframe%20.png)

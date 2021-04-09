@@ -144,7 +144,7 @@ PDMS utilizes a local database for reading and writing data for the vehicle info
 >>> * Function: A page that allows the user to add medications and specify features to the local database. 
 >>> * Dependencies: Prescriptions
 
-**Delete Medications** --- _ID_: Display Medications 
+**Display Medications** --- _ID_: Display Medications 
 >>> * Function: A page that allows the user to display medications from the local database. 
 >>> * Dependencies: Prescriptions
 

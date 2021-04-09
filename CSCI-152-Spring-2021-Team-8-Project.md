@@ -144,8 +144,8 @@ PDMS utilizes a local database for reading and writing data for the vehicle info
 >>> * Function: A page that allows the user to add medications and specify features to the local database. 
 >>> * Dependencies: Prescriptions
 
-**Delete Medications** --- _ID_: Delete Medications 
->>> * Function: A page that allows the user to delete medications from the local database. 
+**Delete Medications** --- _ID_: Display Medications 
+>>> * Function: A page that allows the user to display medications from the local database. 
 >>> * Dependencies: Prescriptions
 
 **Update Account Info** --- _ID_: D-Update
@@ -194,7 +194,7 @@ PDMS utilizes a local database for reading and writing data for the vehicle info
 If the user logins 3 times, the user will be locked out of the account automatically for the sake of protecting account from hackers. 
 
 ## 4 Prioritization 
-![](https://github.com/CSCI-152/Team8/blob/main/CSCI%20152%20Project%20Gnatt%20Chart.pdf)
+![](https://github.com/CSCI-152/Team8/blob/main/ProjectGnatt.png)
 
 
 ## 5 Diagrams

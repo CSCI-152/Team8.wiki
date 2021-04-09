@@ -194,7 +194,7 @@ PDMS utilizes a local database for reading and writing data for the vehicle info
 If the user logins 3 times, the user will be locked out of the account automatically for the sake of protecting account from hackers. 
 
 ## 4 Prioritization 
-![](https://github.com/CSCI-152/Team8/blob/main/Gnatt.png)
+![](https://github.com/CSCI-152/Team8/blob/main/CSCI%20152%20Project%20Gnatt%20Chart.pdf)
 
 
 ## 5 Diagrams

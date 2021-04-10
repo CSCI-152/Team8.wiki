@@ -49,7 +49,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 
 ### **2.1.7 Local Database**
 
-PDMS utilizes a local database for reading and writing data for the vehicle information. The local database stores data in the form of strings and integers, and is accessed by both the patient and doctor login types.
+PDMS utilizes a local database for reading and writing data for PDMS information. The local database stores data in the form of strings and integers, and is accessed by both the patient and doctor login types.
 
 ## 3 Requirements
 

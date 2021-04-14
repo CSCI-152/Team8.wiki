@@ -37,7 +37,7 @@ The Doctor has its own type of login separate from the client, personal details 
 
 
 ### **2.1.4 App Admin**
-The administrator has its own type of login separate from the patient or the doctor types, and is strictly for maintaining the list of users (both client and dealership) with the capability of account deletion.
+The administrator has its own type of login separate from the patient or the doctor types, and is strictly for maintaining the list of users (both client and doctor) with the capability of account deletion.
 
 ### **2.1.5 Server**
 
@@ -45,7 +45,7 @@ The server is driven by Google, and all authentication read/write traffic utiliz
 
 ### **2.1.6 Remote Database**
 
-This project uses Google's Firebase database, which is a platform designed for mobile applications such as MyCar using an Android OS and is classified as a BaaS (Backend-as-a-Service).
+This project uses Google's Firebase database, which is a platform designed for mobile applications such as PDMS using an Android OS and is classified as a BaaS (Backend-as-a-Service).
 
 ### **2.1.7 Local Database**
 

@@ -131,9 +131,9 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: C-Dashboard
 
-### **3.1.6 Dealership UI Elements**
+### **3.1.6 Doctor UI Elements**
 
-**Dealership Dashboard** --- _ID_: D-Dashboard 
+**Doctor Dashboard** --- _ID_: D-Dashboard 
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
 > * Dependencies: Login
 
@@ -146,7 +146,7 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 >>> * Dependencies: Prescriptions
 
 **Display Medications** --- _ID_: Display Medications 
->>> * Function: A page that allows the user to display medications from the local database. 
+>>> * Function: A page that allows the user to display medications from the remote database (Firebase). 
 >>> * Dependencies: Prescriptions
 
 **Update Account Info** --- _ID_: D-Update

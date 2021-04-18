@@ -127,6 +127,10 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 >> * Function: Allows the user modify their account details (name, email, password, etc.) 
 >> * Dependencies: C-Dashboard
 
+**Reservation List** --- _ID_: C-Reservation List
+>> * Function: Allows the user to view appointments 
+>> * Dependencies: C-Calendar and Reservation 
+
 **Client Logout** --- _ID_: C-Logout
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: C-Dashboard
@@ -142,15 +146,15 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 >> * Dependencies: D-Dashboard
 
 **Add Medications** --- _ID_: Add Medications
->>> * Function: A page that allows the user to add medications and specify features to the local database. 
+>>> * Function: A page that allows the user to add medications and specify features to the database. 
 >>> * Dependencies: Prescriptions
 
 **Display Medications** --- _ID_: Display Medications 
 >>> * Function: A page that allows the user to display medications from the remote database (Firebase). 
 >>> * Dependencies: Prescriptions
 
-**Update Account Info** --- _ID_: D-Update
->> * Function: Allows the user modify their account details (name, email, password, etc.) 
+**Doctor Appointments** --- _ID_: D-Doctor Appointments
+>> * Function: Allows doctors to view appointments from list.  
 >> * Dependencies: D-Dashboard
 
 **Client Logout** --- _ID_: D-Logout

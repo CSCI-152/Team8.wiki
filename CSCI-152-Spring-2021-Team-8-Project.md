@@ -47,9 +47,6 @@ The server is driven by Google, and all authentication read/write traffic utiliz
 
 This project uses Google's Firebase database, which is a platform designed for mobile applications such as PDMS using an Android OS and is classified as a BaaS (Backend-as-a-Service).
 
-### **2.1.7 Local Database**
-
-PDMS utilizes a local database for reading and writing data for PDMS information. The local database stores data in the form of strings and integers, and is accessed by both the patient and doctor login types.
 
 ## 3 Requirements
 
@@ -65,6 +62,7 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 * Bill
 * Reservation
 * Calendar
+* Reservation List
 * Contact Us
 * About Us
 
@@ -75,6 +73,7 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 * Dashboard
 * Patient Chart
 * Medications
+* Hospital Registration 
 * Appointment Page 
 
 ### **3.1.3 Administrator UI Requirements Overview**
@@ -156,6 +155,10 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 **Doctor Appointments** --- _ID_: D-Doctor Appointments
 >> * Function: Allows doctors to view appointments from list.  
 >> * Dependencies: D-Dashboard
+
+**Register Hospital** --- _ID_: D-Register Hospital
+>> * Function: Allows doctor to register hospital to be put on reservation or search   
+>> * Dependencies: C-Dashboard
 
 **Client Logout** --- _ID_: D-Logout
 >> * Function: Logs the user out of the app. 

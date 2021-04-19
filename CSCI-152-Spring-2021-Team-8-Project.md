@@ -168,15 +168,15 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 > * Dependencies: Login
 
 **View Accounts** --- _ID_: Accounts
->> * Function: Displays a list of user accounts currently registered on the app. 
+>> * Function: Displays a list of patient accounts currently registered on the app. 
 >> * Dependencies: A-Dashboard
 
 **Delete Account** --- _ID_: UserDelete
->>> * Function: Lets the admin delete a user account from the app. 
+>>> * Function: Lets the admin delete a patient account from the app. 
 >>> * Dependencies: Accounts
 
 **Administrator Logout** --- _ID_: A-Logout
->> * Function: Logs the user out of the app. 
+>> * Function: Logs the patient out of the app. 
 >> * Dependencies: A-Dashboard
 
 ### **3.2 Functional Requirements**

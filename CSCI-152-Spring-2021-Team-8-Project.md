@@ -10,7 +10,7 @@ PDMS is a mobile application that will help patients schedule their appointments
 
 Three different user types can access the software:
 
-* Client (patient)
+* Patient
 * Doctor
 * App Admin
 
@@ -24,12 +24,12 @@ This document will go over PDMS and its functions. In the second section, the do
 
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMSProjectComponents.png)
 
-### **2.1.1 Client, Doctor, and Admin**
+### **2.1.1 Patient, Doctor, and Admin**
 
-The client, doctor, and admin are the users that interact with the server. Interacting with the server will be how the user get most of the information and data. 
+The patient, doctor, and admin are the users that interact with the server. Interacting with the server will be how the user get most of the information and data. 
 
-### **2.1.2 Client**
-The client interfaces with the server, which in turn hosts the database holding the data that the client interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The client also searches for dates using a local database, and features are able to be filtered and isolated to finalize a choice for their respective appointments with their doctors.
+### **2.1.2 Patient**
+The patient interfaces with the server, which in turn hosts the database holding the data that the patient interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The patient also searches for dates using a local database, and features are able to be filtered and isolated to finalize a choice for their respective appointments with their doctors.
 
 
 ### **2.1.3 Doctor**
@@ -55,7 +55,7 @@ PDMS utilizes a local database for reading and writing data for PDMS information
 
 ### 3.1 External Interface Requirements
 
-### **3.1.1 Client UI Requirements Overview**
+### **3.1.1 Patient UI Requirements Overview**
 
 * Login
 * Registration

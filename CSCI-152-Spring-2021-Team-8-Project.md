@@ -79,6 +79,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 ### **3.1.3 Administrator UI Requirements Overview**
 
 * Login
+* Registration
 * Account Search
 * Modify Bill 
 
@@ -108,13 +109,13 @@ This project uses Google's Firebase database, which is a platform designed for m
 
 **Calendar and Reservation** --- _ID_: Calendar
 >>>> * Function: Allows user to 
->>>> * Dependencies: C-Dashboard, Calendar and Reserverations
+>>>> * Dependencies: C-Dashboard, Calendar and Reservations
 
 **Order Confirmation** --- _ID_: Settings 
 >>>>> * Function: Provides a confirmation of the reservation in the Shopping Cart. 
 >>>>> * Dependencies: Settings
 
-**Current Reservations** --- _ID_: Reservations
+**Current Reservations** --- _ID_: Reservation List 
 >> * Function: Displays the user's current orders with name of the doctor, features, and how long the appointment will last. 
 >> * Dependencies: C-Dashboard
 
@@ -129,6 +130,10 @@ This project uses Google's Firebase database, which is a platform designed for m
 **Reservation List** --- _ID_: C-Reservation List
 >> * Function: Allows the user to view appointments 
 >> * Dependencies: C-Calendar and Reservation 
+
+**Bill** --- _ID_: Bill
+>>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
+>>> * Dependencies: C-Dashboard, A-Dashboard, A-Admin Modify Bill, C-Patient Chart, D-Dashboard
 
 **Client Logout** --- _ID_: C-Logout
 >> * Function: Logs the user out of the app. 
@@ -174,7 +179,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * Function: Displays a list of patient accounts currently registered on the app. 
 >> * Dependencies: A-Dashboard
 
-**Delete Account** --- _ID_: UserDelete
+**Delete Account** --- _ID_: User Delete
 >>> * Function: Lets the admin delete a patient account from the app. 
 >>> * Dependencies: Accounts
 

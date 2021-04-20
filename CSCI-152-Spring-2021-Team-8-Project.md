@@ -1,4 +1,4 @@
-# PDMS
+# PDMS (Patient Doctor Management System)
 
 ## 1. Introduction
 

@@ -63,6 +63,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 * Reservation
 * Calendar
 * Reservation List
+* Dosage 
 * Contact Us
 * About Us
 
@@ -115,9 +116,9 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>>>> * Function: Provides a confirmation of the reservation in the Shopping Cart. 
 >>>>> * Dependencies: Settings
 
-**Current Reservations** --- _ID_: Reservation List 
->> * Function: Displays the user's current orders with name of the doctor, features, and how long the appointment will last. 
->> * Dependencies: C-Dashboard
+**Current Prescription** --- _ID_: Patient Dosage
+>> * Function: Displays prescription for patient to refer to from doctor dashboard. 
+>> * Dependencies: D-Dashboard, Prescriptions
 
 **Calendar View** --- _ID_: Calendar
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
@@ -149,7 +150,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * Function: A page that displays the entire patient history available to be reserved by the doctor. The doctor can add or delete patients and their history here. 
 >> * Dependencies: D-Dashboard
 
-**Add Medications** --- _ID_: Add Medications
+**Add Medications** --- _ID_: Add Prescriptions
 >>> * Function: A page that allows the user to add medications and specify features to the database. 
 >>> * Dependencies: Prescriptions
 

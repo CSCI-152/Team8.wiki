@@ -227,8 +227,8 @@ If the user logins 3 times, the user will be locked out of the account automatic
 
 ### **5.3 Wireframes**
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Login%20Wireframe.png)
-![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Forgot%20Password%20Wireframe.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Register%20Wireframe.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Forgot%20Password%20Wireframe.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Dashboard%20Wireframe.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Admin%20Dashboard.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Doctor%20Dashboard.png)
@@ -245,7 +245,12 @@ If the user logins 3 times, the user will be locked out of the account automatic
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Contact%20Us%20Wireframe%20%233.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Contact%20Us%20Wireframe%20%234.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20About%20Us%20Wireframe.png)
-![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Bill%20Wireframe.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Dosage%20Wireframe.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Bill%20Wireframe%20%231.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Bill%20Wireframe%20%233.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Bill%20Wireframe%20%233.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Reservation%20List%20Wireframe.png)
+![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Patient%20Reservation%20List%20Wireframe%20%232.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Doctor%20Appointments%20Wireframe%20.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Doctor%20Patient%20Chart%20Wireframe.png)
 ![](https://github.com/CSCI-152/Team8/blob/main/PDMS%20Doctor%20Medications%20Wireframe.png)

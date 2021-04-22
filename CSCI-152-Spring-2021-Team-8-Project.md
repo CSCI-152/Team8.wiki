@@ -94,9 +94,9 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * Function: Allows the user to register an account to use the app. 
 >> * Dependencies: Login
 
-### **3.1.5 Client UI Elements**
+### **3.1.5 Patient UI Elements**
 
-**Client Dashboard** --- _ID_: C-Dashboard
+**Patient Dashboard** --- _ID_: C-Dashboard
 > * Function: A landing page after login. Hosts a number of features the client can use to do various tasks. 
 > * Dependencies: Login
 

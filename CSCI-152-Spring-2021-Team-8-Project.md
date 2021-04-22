@@ -29,15 +29,15 @@ This document will go over PDMS and its functions. In the second section, the do
 The patient, doctor, and admin are the users that interact with the server. Interacting with the server will be how the user get most of the information and data. 
 
 ### **2.1.2 Patient**
-The patient interfaces with the server, which in turn hosts the database holding the data that the patient interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The patient also searches for dates using a local database, and features are able to be filtered and isolated to finalize a choice for their respective appointments with their doctors.
+The patient interfaces with the server, which in turn hosts the database holding the data that the patient interacts with. Personal details such as name, email, address, and password are stored using encrypted techniques. The patient also searches for dates using a remote database, and features are able to be filtered and isolated to finalize a choice for their respective appointments with their doctors.
 
 
 ### **2.1.3 Doctor**
-The Doctor has its own type of login separate from the client, personal details of the business can be stored using encrypted methods. Patients' history from their patient charts to be looked into by the doctor  are stored in a local database.
+The Doctor has the same login as Patient. The only difference is that doctor will be able to login with the checkbox availability in the register. Most of the personal details of the appointment can be stored using encrypted methods. Patients' history from their patient charts to be looked into by the doctor  are stored in a remote database.
 
 
 ### **2.1.4 App Admin**
-The administrator has its own type of login separate from the patient or the doctor types, and is strictly for maintaining the list of users (both client and doctor) with the capability of account deletion.
+The administrator also has the same login as doctor and patient. The admin is able to login with the checkbox availability, which makes it separate from the patient or the doctor types. It is strictly for maintaining the list of users (patients) with the capability of account deletion.
 
 ### **2.1.5 Server**
 

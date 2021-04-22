@@ -124,10 +124,6 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
 >>> * Dependencies: Calendar and Reservations
 
-**Update Account Info** --- _ID_: C-Update
->> * Function: Allows the patient modify their account details (name, email, password, etc.) 
->> * Dependencies: C-Dashboard
-
 **Reservation List** --- _ID_: C-Reservation List
 >> * Function: Allows the patient to view appointments
 >> * Dependencies: C-Calendar and Reservation 
@@ -146,7 +142,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
 > * Dependencies: Login
 
-**View Patient Chart** --- _ID_: Patient Chart 
+**View/Accept/Decline Patient Chart** --- _ID_: Patient Chart 
 >> * Function: A page that displays the entire patient history available to be reserved by the doctor. The doctor can add or delete patients and their history here. 
 >> * Dependencies: D-Dashboard
 
@@ -154,7 +150,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>> * Function: A page that allows the user to add medications and specify features to the database. 
 >>> * Dependencies: Prescriptions
 
-**Display Medications** --- _ID_: Display Medications 
+**Display Medications** --- _ID_: Display Prescriptions 
 >>> * Function: A page that allows the user to display medications from the remote database (Firebase). 
 >>> * Dependencies: Prescriptions
 

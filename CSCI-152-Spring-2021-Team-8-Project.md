@@ -87,11 +87,11 @@ This project uses Google's Firebase database, which is a platform designed for m
 ### **3.1.4 Shared UI Elements**
 
 **Login Screen** --- _ID_: Login
-> * Function: Allows the user to login to the app. 
+> * Function: Allows the patient to login to the app. 
 > * Dependencies: None
 
 **Registration Screen** --- _ID_: Register
->> * Function: Allows the user to register an account to use the app. 
+>> * Function: Allows the patient to register an account to use the app. 
 >> * Dependencies: Login
 
 ### **3.1.5 Patient UI Elements**
@@ -113,8 +113,8 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>>> * Dependencies: C-Dashboard, Calendar and Reservations
 
 **Order Confirmation** --- _ID_: Settings 
->>>>> * Function: Provides a confirmation of the reservation in the Shopping Cart. 
->>>>> * Dependencies: Settings
+>>>>> * Function: Provides a confirmation of discounts and doctor additions in the Search. 
+>>>>> * Dependencies: C-Settings
 
 **Current Prescription** --- _ID_: Patient Dosage
 >> * Function: Displays prescription for patient to refer to from doctor dashboard. 
@@ -125,11 +125,11 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>> * Dependencies: Calendar and Reservations
 
 **Update Account Info** --- _ID_: C-Update
->> * Function: Allows the user modify their account details (name, email, password, etc.) 
+>> * Function: Allows the patient modify their account details (name, email, password, etc.) 
 >> * Dependencies: C-Dashboard
 
 **Reservation List** --- _ID_: C-Reservation List
->> * Function: Allows the user to view appointments 
+>> * Function: Allows the patient to view appointments
 >> * Dependencies: C-Calendar and Reservation 
 
 **Bill** --- _ID_: Bill
@@ -176,13 +176,13 @@ This project uses Google's Firebase database, which is a platform designed for m
 > * Function: A landing page after login. Hosts a number of features the user can use to do various tasks. 
 > * Dependencies: Login
 
-**View Accounts** --- _ID_: Accounts
+**Add, View, and Delete Accounts** --- _ID_: Admin Account Search
 >> * Function: Displays a list of patient accounts currently registered on the app. 
->> * Dependencies: A-Dashboard
+>> * Dependencies: A-Dashboard, A-Admin Account Search
 
-**Delete Account** --- _ID_: User Delete
->>> * Function: Lets the admin delete a patient account from the app. 
->>> * Dependencies: Accounts
+**Modify Fees** --- _ID_: Admin Modify Fees
+>>> * Function: Lets the admin modify fees for the appointment.  
+>>> * Dependencies: A-Modify Fees
 
 **Administrator Logout** --- _ID_: A-Logout
 >> * Function: Logs the patient out of the app. 

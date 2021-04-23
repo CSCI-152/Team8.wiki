@@ -128,6 +128,14 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * Function: Allows the patient to view appointments
 >> * Dependencies: C-Calendar and Reservation 
 
+**Contact Us Information** --- _ID_: C-Contact Us
+>> * Function: Allows the patient to view contact information regarding doctors and admins
+>> * Dependencies: C-Contact Us Information
+
+**About Us Information** --- _ID_: C-About Us
+>> * Function: Allows the patient to view information about the app. 
+>> * Dependencies: C-About Us Information   
+
 **Bill** --- _ID_: Bill
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
 >>> * Dependencies: C-Dashboard, A-Dashboard, A-Admin Modify Bill, C-Patient Chart, D-Dashboard

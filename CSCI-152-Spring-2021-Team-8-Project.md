@@ -316,7 +316,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * DEP: FR0, FR1
 
 **3.2.19 FR20**
->> * ID: FR19 – Admin Account Search
+>> * ID: FR20 – Admin Account Search
 >> * DESC: Allow admin to view, update, add, or delete patient accounts
 >> * RAT: Allow admin to view patient accounts. 
 >> * DEP: FR20

@@ -195,6 +195,132 @@ This project uses Google's Firebase database, which is a platform designed for m
 
 ### **3.2 Functional Requirements**
 
+**3.2.0 FR0**
+>> * ID: FR0 – Login
+>> * DESC: The login page for any type of user to login into their account.
+>> * Rat: For any type of user to login into the app whether it be patient, doctor, or admin.
+>> * DEP: None
+
+**3.2.1 FR1**
+>> * ID: FR1 – User Registration 
+>> * DESC: Any type of user can access the register through the login page. The user provides name, email and password to be register.
+>> * RAT: For the user (patient, doctor, and admin) to register on the application
+>> * DEP: FR0
+
+**3.2.2 FR2**
+>> * ID:FR2 –  Patient Dashboard
+>> * DESC: After patient login, they will go to the dashboard. The dashboard will have option such as search, reservation, settings, profile, and more for the user the navigate.
+>> * RAT: For the user to navigate to other functions of their respective dashboard
+>> * DEP: FR1
+
+**3.2.3 FR3**
+>> * ID: FR3 – Profile
+>> * DESC: In the Dashboard, patient can go to profile. Profile allows user to view the info they set. 
+>> * RAT: For user to view self-info
+>> * DEP: FR3
+
+**3.2.4 FR4**
+>> * ID: FR4 – Edit Profile
+>> * DESC: Patient can change and update their profile. Can be access through profile.
+>> * RAT: For user to change and update profile
+>> * DEP: FR4
+
+**3.2.5 FR5**
+>> * ID: FR5 – Search
+>> * DESC: Search can be access through dashboard. Search allow the patient to search for their doctors if they need help on finding the right one to have an appointment with. 
+>> * RAT: For patient to search doctor
+>> * DEP: FR2
+
+**3.2.6 FR6**
+>> * ID: FR6 – Appointment Reservation
+>> * DESC: After choosing the vehicle to rent, patient will go to the reservation page. User can choose the dates to reserve the vehicle for.
+>> * RAT: For user the reserve appointment
+>> * DEP: FR6
+
+**3.2.7 FR7**
+>> * ID: FR7 – Calendar
+>> * DESC: Calendar can be access through dashboard and reservation. Calendar allow user to view their reservations.
+>> * RAT: For patient to view reservations.
+>> * DEP: FR2, FR6
+
+**3.2.8 FR8**
+>> * ID: FR8 – Settings 
+>> * DESC: Patient can turn on notifications for discounts or new addition of doctors.
+>> * RAT: For confirming new discounts or new doctors.
+>> * DEP: FR2, FR8
+
+**3.2.9 FR9**
+>> * ID: FR10 – Patient Bill 
+>> * DESC: Patient can view their respective bill 
+>> * RAT: For patient to view their respective bill 
+>> * DEP: FR20
+
+**3.2.10 FR10**
+>> * ID: FR10 – Patient Dosage 
+>> * DESC: Patient can view their respective doctor's prescription. 
+>> * RAT: For patient to view their respective doctor's prescription
+>> * DEP: FR13, FR10
+
+**3.2.11 FR11**
+>> * ID: FR11 – Patient Contact Us
+>> * DESC: Patient can view their contact information about doctors and admin.  
+>> * RAT: For patient to view their contact information. 
+>> * DEP: FR2
+
+**3.2.12 FR12**
+>> * ID: FR12 – Patient About Us 
+>> * DESC: Patient can learn about the purpose of the app. 
+>> * RAT: For patient to learn more about the app. 
+>> * DEP: FR2
+
+**3.2.13 FR13**
+>> * ID: FR13 – Doctor Dashboard
+>> * DESC: Through dashboard, doctor can view features.  
+>> * RAT: For doctor to view features. 
+>> * DEP: FR0, FR1
+
+**3.2.14 FR14**
+>> * ID: FR14 – Doctor Appointments
+>> * DESC: Through dashboard, doctor can view appointments. 
+>> * RAT: For doctor to view appointments. 
+>> * DEP: FR10, FR7, FR6
+
+**3.2.15 FR15**
+>> * ID: FR15 – Doctor Prescription
+>> * DESC: Doctor can add prescription and doctor can view prescriptions he's written. 
+>> * RAT: For doctor to view and update prescription.
+>> * DEP: FR10
+
+**3.2.16 FR16**
+>> * ID: FR16 – Doctor Patient Chart
+>> * DESC: Patient Chart allows doctor to view appointments. Doctor can accept or decline. 
+>> * RAT: For doctor to view appointments.
+>> * DEP: FR12, FR6, FR7
+
+**3.2.17 FR17**
+>> * ID: FR17 – Doctor Hospital Reservation 
+>> * DESC: Doctor can add hospital to search.
+>> * RAT: For doctor to add hospital. 
+>> * DEP: FR5, FR6, FR7, FR14, FR16
+
+**3.2.18 FR18**
+>> * ID: FR18 – Admin Dashboard
+>> * DESC: Through dashboard, admin can view features.  
+>> * RAT: For admin to view features. 
+>> * DEP: FR0, FR1
+
+**3.2.19 FR19**
+>> * ID: FR19 – Admin Account Search
+>> * DESC: Allow admin to view, update, add, or delete patient accounts
+>> * RAT: Allow admin to view patient accounts. 
+>> * DEP: FR18
+
+**3.2.20 FR20**
+>> * ID: FR17 – Admin Modify Fees 
+>> * DESC: Allow admin to modify fees 
+>> * RAT: Allow admin to modify fees.  
+>> * DEP: FR20, FR9
+
 ## 3.3 Non-Functional Requirements 
 **3.3.1 NFR1**
 >> * ID: Performance  

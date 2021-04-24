@@ -59,6 +59,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 * Dashboard
 * Settings
 * Search
+* Profile
 * Bill
 * Reservation
 * Calendar
@@ -73,7 +74,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 * Registration
 * Dashboard
 * Patient Chart
-* Medications
+* Prescription
 * Hospital Registration 
 * Appointment Page 
 
@@ -102,15 +103,15 @@ This project uses Google's Firebase database, which is a platform designed for m
 
 **Search Hospitals** --- _ID_: Search
 >> * Function: Searches for doctor based on a number of filters customized by the user. 
->> * Dependencies: C-Dashboard
+>> * Dependencies: P-Dashboard
 
 **Calendar and Reservation** --- _ID_: Reservation
 >>> * Function: Allows the user to reserve appointment based on their search criteria on the Search page. 
->>> * Dependencies: Search, Calendar and Reservations
+>>> * Dependencies: P-Search, P-Calendar and Reservations
 
 **Calendar and Reservation** --- _ID_: Calendar
 >>>> * Function: Allows user to 
->>>> * Dependencies: C-Dashboard, Calendar and Reservations
+>>>> * Dependencies: P-Dashboard, P-Calendar and Reservations
 
 **Order Confirmation** --- _ID_: Settings 
 >>>>> * Function: Provides a confirmation of discounts and doctor additions in the Search. 
@@ -118,31 +119,31 @@ This project uses Google's Firebase database, which is a platform designed for m
 
 **Current Prescription** --- _ID_: Patient Dosage
 >> * Function: Displays prescription for patient to refer to from doctor dashboard. 
->> * Dependencies: D-Dashboard, Prescriptions
+>> * Dependencies: D-Dashboard, D-Prescriptions
 
 **Calendar View** --- _ID_: Calendar
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
->>> * Dependencies: Calendar and Reservations
+>>> * Dependencies: P-Calendar and Reservations
 
 **Reservation List** --- _ID_: C-Reservation List
 >> * Function: Allows the patient to view appointments
->> * Dependencies: C-Calendar and Reservation 
+>> * Dependencies: P-Calendar and Reservation 
 
 **Contact Us Information** --- _ID_: C-Contact Us
 >> * Function: Allows the patient to view contact information regarding doctors and admins
->> * Dependencies: C-Contact Us Information
+>> * Dependencies: P-Contact Us Information
 
 **About Us Information** --- _ID_: C-About Us
 >> * Function: Allows the patient to view information about the app. 
->> * Dependencies: C-About Us Information   
+>> * Dependencies: P-About Us Information   
 
 **Bill** --- _ID_: Bill
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
->>> * Dependencies: C-Dashboard, A-Dashboard, A-Admin Modify Bill, C-Patient Chart, D-Dashboard
+>>> * Dependencies: P-Dashboard, A-Dashboard, A-Admin Modify Bill, D-Patient Chart, D-Dashboard
 
 **Client Logout** --- _ID_: C-Logout
 >> * Function: Logs the user out of the app. 
->> * Dependencies: C-Dashboard
+>> * Dependencies: P-Dashboard
 
 ### **3.1.6 Doctor UI Elements**
 
@@ -154,21 +155,21 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * Function: A page that displays the entire patient history available to be reserved by the doctor. The doctor can add or delete patients and their history here. 
 >> * Dependencies: D-Dashboard
 
-**Add Medications** --- _ID_: Add Prescriptions
+**Add Prescription** --- _ID_: Add Prescriptions
 >>> * Function: A page that allows the user to add medications and specify features to the database. 
->>> * Dependencies: Prescriptions
+>>> * Dependencies: D-Prescription
 
-**Display Medications** --- _ID_: Display Prescriptions 
+**Display Prescription** --- _ID_: Display Prescriptions 
 >>> * Function: A page that allows the user to display medications from the remote database (Firebase). 
->>> * Dependencies: Prescriptions
+>>> * Dependencies: D-Prescription
 
 **Doctor Appointments** --- _ID_: D-Doctor Appointments
 >> * Function: Allows doctors to view appointments from list.  
->> * Dependencies: D-Dashboard
+>> * Dependencies: D-Dashboard, P-Calendar and Reservation, D-Patient Chart, 
 
-**Register Hospital** --- _ID_: D-Register Hospital
+**Hospital Registration** --- _ID_: D-Register Hospital
 >> * Function: Allows doctor to register hospital to be put on reservation or search   
->> * Dependencies: C-Dashboard
+>> * Dependencies: D-Dashboard, P-Search, P-Calendar and Reservation
 
 **Client Logout** --- _ID_: D-Logout
 >> * Function: Logs the user out of the app. 
@@ -186,7 +187,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 
 **Modify Fees** --- _ID_: Admin Modify Fees
 >>> * Function: Lets the admin modify fees for the appointment.  
->>> * Dependencies: A-Modify Fees
+>>> * Dependencies: A-Modify Fees, P-Bill 
 
 **Administrator Logout** --- _ID_: A-Logout
 >> * Function: Logs the patient out of the app. 

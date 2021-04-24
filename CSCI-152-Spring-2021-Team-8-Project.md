@@ -141,7 +141,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>> * Function: Shows a calendar page that highlights which dates the user has a reservation for. 
 >>> * Dependencies: P-Dashboard, A-Dashboard, A-Admin Modify Bill, D-Patient Chart, D-Dashboard
 
-**Client Logout** --- _ID_: C-Logout
+**Patient Logout** --- _ID_: P-Logout
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: P-Dashboard
 
@@ -171,7 +171,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * Function: Allows doctor to register hospital to be put on reservation or search   
 >> * Dependencies: D-Dashboard, P-Search, P-Calendar and Reservation
 
-**Client Logout** --- _ID_: D-Logout
+**Doctor Logout** --- _ID_: D-Logout
 >> * Function: Logs the user out of the app. 
 >> * Dependencies: D-Dashboard
 
@@ -189,7 +189,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>> * Function: Lets the admin modify fees for the appointment.  
 >>> * Dependencies: A-Modify Fees, P-Bill 
 
-**Administrator Logout** --- _ID_: A-Logout
+**Admin Logout** --- _ID_: A-Logout
 >> * Function: Logs the patient out of the app. 
 >> * Dependencies: A-Dashboard
 

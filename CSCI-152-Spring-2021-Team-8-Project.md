@@ -3,15 +3,15 @@
 ## 1. Introduction
 
 ### **1.1 Purpose**
-PDMS is a mobile application that will help patients schedule their appointments with doctors online. This platform is for patients who are unable to see their doctor in person to schedule their appointments. 
+PDMS is a mobile application that will help patients not only schedule their appointments with doctors online, but get recommended dosage to get better. This platform is for patients who are unable to see their doctor in person to schedule their appointments. 
 
 ### **1.2 Scope**
 
 
 Three different user types can access the software:
 
-* Patient
-* Doctor
+* App Patient
+* App Doctor
 * App Admin
 
 ### **1.3 Overview**
@@ -326,6 +326,12 @@ This project uses Google's Firebase database, which is a platform designed for m
 >> * DESC: Allow admin to modify fees 
 >> * RAT: Allow admin to modify fees.  
 >> * DEP: FR19, FR9
+
+**3.2.22 FR22**
+>> * ID: FR21 – Logout 
+>> * DESC: Allow any type of user to logout
+>> * RAT: Allow admin to logout  
+>> * DEP: FR22
 
 ## 3.3 Non-Functional Requirements 
 **3.3.1 NFR1**

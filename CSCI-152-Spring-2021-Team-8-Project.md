@@ -113,7 +113,7 @@ This project uses Google's Firebase database, which is a platform designed for m
 >>>> * Function: Allows user to 
 >>>> * Dependencies: P-Dashboard, P-Calendar and Reservations
 
-**Order Confirmation** --- _ID_: Settings 
+**Notifications** --- _ID_: Settings 
 >>>>> * Function: Provides a confirmation of discounts and doctor additions in the Search. 
 >>>>> * Dependencies: C-Settings
 
